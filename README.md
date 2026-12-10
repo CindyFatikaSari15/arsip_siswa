@@ -24,30 +24,29 @@ Aplikasi web untuk mengelola arsip dokumen administrasi siswa di SMP 1 Muhammadi
 - Backup dan pemulihan data
 - Validasi input dan tampilan responsif
 
+## Dokumentasi Aplikasi
+### Halaman Login
+<img width="957" height="443" alt="image" src="https://github.com/user-attachments/assets/155372ea-e4a6-4c15-96cb-15031342e45b" />
+
+### Halaman Daftar
+<img width="959" height="446" alt="image" src="https://github.com/user-attachments/assets/93121891-b3c2-45c0-aa03-6390a5b86e75" />
+
+### Halaman Admin TU
+<img width="959" height="446" alt="image" src="https://github.com/user-attachments/assets/44991ee0-98c2-457c-96d4-e3981a4abad1" />
+
+### Halaman Guru
+<img width="959" height="448" alt="image" src="https://github.com/user-attachments/assets/95e42364-eb96-442e-ba06-8c4e45646b51" />
+
+### Halaman Siswa
+<img width="959" height="446" alt="image" src="https://github.com/user-attachments/assets/3cf6afdb-9a53-44a2-afae-1cb49ef8a8be" />
+
 ## Instalasi
-
-### A. Menjalankan Secara Lokal
-
-1. Pasang XAMPP, lalu jalankan Apache dan MySQL.
-2. Clone repositori ke folder `htdocs`:
-   ```bash
-   git clone https://github.com/CindyFatikaSari15/arsip-sekolah.git C:/xampp/htdocs/arsip-siswa
-   ```
-3. Buka `http://localhost/phpmyadmin`, buat database sesuai konfigurasi aplikasi, lalu impor file SQL database.
-4. Sesuaikan pengaturan koneksi database pada file konfigurasi untuk lingkungan lokal.
-5. Pastikan folder `uploads/` dapat ditulis oleh server.
-6. Buka `http://localhost/arsip-siswa/` di browser.
-
-### B. Menjalankan Secara Online
-
-1. Buat akun hosting di InfinityFree.
-2. Buat database melalui menu **MySQL Databases** pada Control Panel.
-3. Impor file SQL database melalui phpMyAdmin.
-4. Sesuaikan pengaturan koneksi database pada file `config.php` dan `koneksi.php` menggunakan hostname, username, password, dan nama database dari InfinityFree.
-5. Unggah seluruh file aplikasi ke folder `htdocs` pada File Manager InfinityFree.
-6. Pastikan folder `uploads/` tersedia dan dapat digunakan untuk penyimpanan dokumen.
-7. Buka aplikasi melalui alamat:
-   https://arsipsiswa.wuaze.com
+1. Clone repo: `git clone https://github.com/CindyFatikaSari15/arsip_siswa.git`
+2. Pindahkan folder ke `C:\xampp\htdocs\`
+3. Jalankan Apache dan MySQL di XAMPP
+4. Buka phpMyAdmin, buat database, lalu import file `.sql`
+5. Sesuaikan koneksi database di file konfigurasi
+6. Buka `http://localhost/arsip_siswa`
 
 ## Penggunaan
 
